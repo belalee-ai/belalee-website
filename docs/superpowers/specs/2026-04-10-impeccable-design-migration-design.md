@@ -2,7 +2,7 @@
 
 ## 概述
 
-将个人网站（梨贝拉 / liwenhui.vercel.app）从当前的青绿色系 DaisyUI pastel 风格，分阶段迁移到 DESIGN.md 定义的 Airbnb 风格设计系统。使用 Impeccable 作为全程质量护栏。
+将个人网站（李贝拉Bela / liwenhui.vercel.app）从当前的青绿色系 DaisyUI pastel 风格，分阶段迁移到 DESIGN.md 定义的 Airbnb 风格设计系统。使用 Impeccable 作为全程质量护栏。
 
 ## 决策记录
 
