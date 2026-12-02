@@ -316,7 +316,7 @@ git commit -m "feat: migrate global.css from teal oklch to Airbnb Rausch Red col
 
 - [ ] **Step 1: Update Header.astro**
 
-The header already uses DaisyUI classes (`bg-base-100`, `text-base-content`) which will auto-inherit the new theme. No color changes needed. Verify the mobile navbar brand text "梨贝拉" renders correctly with new fonts.
+The header already uses DaisyUI classes (`bg-base-100`, `text-base-content`) which will auto-inherit the new theme. No color changes needed. Verify the mobile navbar brand text "李贝拉Bela" renders correctly with new fonts.
 
 - [ ] **Step 2: Update SideBar.astro**
 
